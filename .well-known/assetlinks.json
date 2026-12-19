@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.andres.nucleo",
+      "sha256_cert_fingerprints": ["A8:3D:C2:47:8B:2D:A3:86:32:BB:0A:C8:98:E4:E2:62:8A:36:E0:45:64:3C:79:FF:6D:D1:09:CF:20:E3:05:31"]
+    }
+  }
+]
